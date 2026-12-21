@@ -1,0 +1,8 @@
+{
+  "commit": "cd503c163717a55db9611fd0ecd58cf9c16f7a9e",
+  "files": {
+    "native-arm64.tar.zst": {"size": 7894707, "sha256": "86813cbe437c5355052d42bd105b3fbd1bf6319b7509da6258ed65b21b491780"},
+    "boot-native-holo.img": {"size": 21234986, "sha256": "f28ed1d176366513b415e227fbd489966151d0a627f6610cd0b45827ede94308"},
+    "installer.img": {"size": 35038506, "sha256": "77228aa9cd769d85a5737dd7e482af3e8240047d1ca73c41f47bb7c2466b6778"}
+  }
+}
